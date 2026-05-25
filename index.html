@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sn Farm</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background:#f5f1e8;
+      color:#333;
+    }
+
+    header{
+      background:#3e2c1c;
+      color:white;
+      padding:20px 10%;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      position:sticky;
+      top:0;
+    }
+
+    header h1{
+      font-size:28px;
+      letter-spacing:2px;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin-left:20px;
+      transition:0.3s;
+    }
+
+    nav a:hover{
+      color:#d4a373;
+    }
+
+    .hero{
+      height:90vh;
+      background:url('https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?q=80&w=1400&auto=format&fit=crop') center/cover;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      color:white;
+    }
+
+    .hero-content{
+      background:rgba(0,0,0,0.5);
+      padding:40px;
+      border-radius:15px;
+    }
+
+    .hero h2{
+      font-size:50px;
+      margin-bottom:15px;
+    }
+
+    .hero p{
+      font-size:20px;
+      margin-bottom:20px;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:12px 30px;
+      background:#d4a373;
+      color:white;
+      text-decoration:none;
+      border-radius:30px;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#b07d4f;
+    }
+
+    .produk{
+      padding:70px 10%;
+      text-align:center;
+    }
+
+    .produk h2{
+      font-size:40px;
+      margin-bottom:40px;
+      color:#3e2c1c;
+    }
+
+    .card-container{
+      display:flex;
+      justify-content:center;
+      gap:30px;
+      flex-wrap:wrap;
+    }
+
+    .card{
+      background:white;
+      width:300px;
+      border-radius:20px;
+      overflow:hidden;
+      box-shadow:0 5px 15px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+    }
+
+    .card img{
+      width:100%;
+      height:220px;
+      object-fit:cover;
+    }
+
+    .card-body{
+      padding:20px;
+    }
+
+    .card-body h3{
+      margin-bottom:10px;
+      color:#3e2c1c;
+    }
+
+    .harga{
+      font-size:28px;
+      color:#d4a373;
+      margin:15px 0;
+      font-weight:bold;
+    }
+
+    .tentang{
+      padding:70px 10%;
+      background:#ede0d4;
+      text-align:center;
+    }
+
+    .tentang h2{
+      font-size:40px;
+      margin-bottom:20px;
+      color:#3e2c1c;
+    }
+
+    .tentang p{
+      max-width:800px;
+      margin:auto;
+      line-height:1.8;
+      font-size:18px;
+    }
+
+    footer{
+      background:#3e2c1c;
+      color:white;
+      text-align:center;
+      padding:20px;
+    }
+
+    @media(max-width:768px){
+      .hero h2{
+        font-size:35px;
+      }
+
+      .hero p{
+        font-size:16px;
+      }
+
+      header{
+        flex-direction:column;
+      }
+
+      nav{
+        margin-top:10px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1> SN - FARM</h1>
+
+    <nav>
+      <a href="#">Home</a>
+      <a href="#produk">Produk</a>
+      <a href="#tentang">Tentang</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Jual Anakan Ayam DOC Bangkok</h2>
+      <p>Kualitas sehat, aktif, dan harga terjangkau</p>
+      <a href="#produk" class="btn">Lihat Produk</a>
+    </div>
+  </section>
+
+  <section class="produk" id="produk">
+    <h2>Produk Kami</h2>
+
+    <div class="card-container">
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?q=80&w=1200&auto=format&fit=crop" alt="DOC Bangkok">
+
+        <div class="card-body">
+          <h3>Anakan Ayam Bangkok DOC</h3>
+
+          <p>
+            Anakan ayam sehat dan aktif cocok untuk peternak pemula maupun profesional.
+          </p>
+
+          <div class="harga">Rp10.000 / ekor</div>
+
+          <a href="https://wa.me/6289512805542" class="btn">
+            Pesan Sekarang
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="tentang" id="tentang">
+    <h2>Tentang Kami</h2>
+
+    <p>
+      Kami menyediakan anakan ayam bangkok berkualitas dengan perawatan terbaik.
+      website ini dibuat agar pelanggan mudah melihat produk dan melakukan pemesanan dengan cepat.
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2026 Peternakan ayam bangkok - Sn Farm | Semua Hak Dilindungi</p>
+  </footer>
+
+</body>
+</html>
